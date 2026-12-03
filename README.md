@@ -2,7 +2,9 @@
 
 Repositório que documenta um notebook do **NotebookLM** construído só com fontes que eu escolhi sobre *O Príncipe*, de Nicolau Maquiavel. Aqui estão o tema, as fontes, a diretriz dada ao notebook, as perguntas que fiz (com as respostas e as citações) e os materiais gerados.
 
-**Link do notebook compartilhado:** https://notebook.google.com/notebook/153c2951-f3a9-4144-bc79-2afd9d2b1a77
+**Link do notebook compartilhado:** https://notebook.google.com/notebook/153c2951-f3a9-4144-bc79-2afd9d2b1a77 
+
+> Observação: o NotebookLM pode pedir login com uma conta Google para abrir o notebook. O conteúdo das respostas e das fontes está documentado neste README e nos prints da pasta [prints](prints/).
 
 ---
 
